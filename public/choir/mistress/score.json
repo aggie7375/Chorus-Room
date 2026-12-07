@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "mistress",
+  "normalizedTitle": "o mistress mine",
+  "title": "O Mistress Mine",
+  "aliases": [
+    "where are you roaming"
+  ],
+  "ppq": 480,
+  "tempoMap": [
+    {
+      "tick": 0,
+      "bpm": 116.0
+    }
+  ],
+  "endTick": 3600,
+  "composer": "Amy Beach",
+  "language": "en",
+  "source": "https://raw.githubusercontent.com/OpenScore/Lieder/38c5db510224d9facdc4b08d741fc788cfb58ea8/scores/Beach%2C_Amy/3_Shakespeare_Songs%2C_Op.37/1_O_Mistress_Mine/lc6564424.mxl",
+  "rights": "OpenScore (CC0), MusicXML transcription. Music by Amy Beach, text by William Shakespeare.",
+  "edition": "Op. 37 \u00b7 vocal excerpt through m. 5",
+  "parts": [
+    {
+      "id": "lead",
+      "label": "Written voice",
+      "body": "female",
+      "events": [
+        {
+          "start": 0,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "O",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 240,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "mis",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 480,
+          "duration": 240,
+          "pitch": 76,
+          "lyric": "tress",
+          "continuation": false,
+          "joinPrevious": true
+        },
+        {
+          "start": 720,
+          "duration": 960,
+          "pitch": 74,
+          "lyric": "mine,",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 1920,
+          "duration": 120,
+          "pitch": 72,
+          "lyric": "where",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 2040,
+          "duration": 120,
+          "pitch": 71,
+          "lyric": "",
+          "continuation": true,
+          "joinPrevious": false
+        },
+        {
+          "start": 2160,
+          "duration": 240,
+          "pitch": 69,
+          "lyric": "are",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 2400,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "you",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 2640,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "roam",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 3120,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "ing?",
+          "continuation": false,
+          "joinPrevious": true
+        }
+      ]
+    }
+  ],
+  "lyricsAvailability": "note-linked"
+}

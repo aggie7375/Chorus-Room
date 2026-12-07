@@ -1,0 +1,245 @@
+[
+  {
+    "id": "twinkle",
+    "title": "Twinkle, Twinkle, Little Star",
+    "aliases": [
+      "twinkle"
+    ],
+    "parts": [
+      {
+        "id": "lead",
+        "label": "Lead",
+        "body": "female"
+      },
+      {
+        "id": "harmony",
+        "label": "Lower harmony",
+        "body": "male"
+      },
+      {
+        "id": "answer",
+        "label": "Echo / response",
+        "body": "child"
+      }
+    ],
+    "version": 1,
+    "ppq": 480,
+    "tempoMap": [
+      {
+        "tick": 0,
+        "bpm": 112
+      }
+    ],
+    "language": "en",
+    "composer": "Traditional",
+    "source": "Ah! vous dirai-je, maman \u00b7 Jane Taylor, The Star (1806)",
+    "rights": "Public-domain melody and text. Prototype arrangement supplied under MIT.",
+    "edition": "English trio",
+    "normalizedTitle": "twinkle twinkle little star",
+    "endTick": 23040,
+    "lyricsAvailability": "note-linked"
+  },
+  {
+    "version": 1,
+    "id": "fairy",
+    "normalizedTitle": "fairy lullaby",
+    "title": "Fairy Lullaby",
+    "aliases": [
+      "philomel",
+      "lullaby"
+    ],
+    "ppq": 480,
+    "tempoMap": [
+      {
+        "tick": 0,
+        "bpm": 110.0
+      }
+    ],
+    "endTick": 5760,
+    "composer": "Amy Beach",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/OpenScore/Lieder/38c5db510224d9facdc4b08d741fc788cfb58ea8/scores/Beach%2C_Amy/3_Shakespeare_Songs%2C_Op.37/3_Fairy_Lullaby/lc6564816.mxl",
+    "rights": "OpenScore (CC0), MusicXML transcription. Music by Amy Beach, text by William Shakespeare.",
+    "edition": "Op. 37 \u00b7 vocal excerpt through m. 12",
+    "parts": [
+      {
+        "id": "lead",
+        "label": "Written voice",
+        "body": "female"
+      }
+    ],
+    "lyricsAvailability": "note-linked"
+  },
+  {
+    "id": "jacques",
+    "title": "Fr\u00e8re Jacques",
+    "aliases": [
+      "frere jacques",
+      "are you sleeping",
+      "brother john"
+    ],
+    "parts": [
+      {
+        "id": "lead",
+        "label": "Lead",
+        "body": "female"
+      },
+      {
+        "id": "harmony",
+        "label": "Lower harmony",
+        "body": "male"
+      },
+      {
+        "id": "answer",
+        "label": "Echo / response",
+        "body": "child"
+      }
+    ],
+    "version": 1,
+    "ppq": 480,
+    "tempoMap": [
+      {
+        "tick": 0,
+        "bpm": 108
+      }
+    ],
+    "language": "en",
+    "composer": "Traditional",
+    "source": "Traditional French round \u00b7 English words",
+    "rights": "Public-domain melody and text. Prototype arrangement supplied under MIT.",
+    "edition": "English trio",
+    "normalizedTitle": "frere jacques",
+    "endTick": 15360,
+    "lyricsAvailability": "note-linked"
+  },
+  {
+    "version": 1,
+    "id": "jacques-study",
+    "title": "Fr\u00e8re Jacques",
+    "normalizedTitle": "frere jacques",
+    "aliases": [],
+    "edition": "Two-bar study \u00b7 solo",
+    "composer": "Traditional",
+    "source": "jacques.musicxml",
+    "rights": "Traditional melody and words. Original fixture engraving supplied under MIT.",
+    "language": "en",
+    "ppq": 480,
+    "tempoMap": [
+      {
+        "tick": 0,
+        "bpm": 108.0
+      }
+    ],
+    "endTick": 3840,
+    "parts": [
+      {
+        "id": "lead",
+        "label": "Voice",
+        "body": "female"
+      }
+    ],
+    "lyricsAvailability": "note-linked"
+  },
+  {
+    "version": 1,
+    "id": "lips",
+    "normalizedTitle": "take o take those lips away",
+    "title": "Take, O Take Those Lips Away",
+    "aliases": [
+      "take those lips away"
+    ],
+    "ppq": 480,
+    "tempoMap": [
+      {
+        "tick": 0,
+        "bpm": 94.0
+      }
+    ],
+    "endTick": 5760,
+    "composer": "Amy Beach",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/OpenScore/Lieder/38c5db510224d9facdc4b08d741fc788cfb58ea8/scores/Beach%2C_Amy/3_Shakespeare_Songs%2C_Op.37/2_Take%2C_O_Take_those_Lips_Away/lc6564767.mxl",
+    "rights": "OpenScore (CC0), MusicXML transcription. Music by Amy Beach, text by William Shakespeare.",
+    "edition": "Op. 37 \u00b7 vocal excerpt through m. 5",
+    "parts": [
+      {
+        "id": "lead",
+        "label": "Written voice",
+        "body": "female"
+      }
+    ],
+    "lyricsAvailability": "note-linked"
+  },
+  {
+    "version": 1,
+    "id": "mistress",
+    "normalizedTitle": "o mistress mine",
+    "title": "O Mistress Mine",
+    "aliases": [
+      "where are you roaming"
+    ],
+    "ppq": 480,
+    "tempoMap": [
+      {
+        "tick": 0,
+        "bpm": 116.0
+      }
+    ],
+    "endTick": 3600,
+    "composer": "Amy Beach",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/OpenScore/Lieder/38c5db510224d9facdc4b08d741fc788cfb58ea8/scores/Beach%2C_Amy/3_Shakespeare_Songs%2C_Op.37/1_O_Mistress_Mine/lc6564424.mxl",
+    "rights": "OpenScore (CC0), MusicXML transcription. Music by Amy Beach, text by William Shakespeare.",
+    "edition": "Op. 37 \u00b7 vocal excerpt through m. 5",
+    "parts": [
+      {
+        "id": "lead",
+        "label": "Written voice",
+        "body": "female"
+      }
+    ],
+    "lyricsAvailability": "note-linked"
+  },
+  {
+    "id": "ode",
+    "title": "Ode to Joy",
+    "aliases": [
+      "beethoven",
+      "ode to joy",
+      "symphony no 9"
+    ],
+    "parts": [
+      {
+        "id": "lead",
+        "label": "Lead",
+        "body": "female"
+      },
+      {
+        "id": "harmony",
+        "label": "Lower harmony",
+        "body": "male"
+      },
+      {
+        "id": "answer",
+        "label": "Echo / response",
+        "body": "child"
+      }
+    ],
+    "version": 1,
+    "ppq": 480,
+    "tempoMap": [
+      {
+        "tick": 0,
+        "bpm": 118
+      }
+    ],
+    "language": "en",
+    "composer": "Ludwig van Beethoven",
+    "source": "Symphony No. 9, finale \u00b7 opening theme",
+    "rights": "Public-domain melody and text. Prototype arrangement supplied under MIT.",
+    "edition": "Opening theme \u00b7 la",
+    "normalizedTitle": "ode to joy",
+    "endTick": 15360,
+    "lyricsAvailability": "vocable"
+  }
+]

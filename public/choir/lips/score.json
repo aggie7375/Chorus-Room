@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "id": "lips",
+  "normalizedTitle": "take o take those lips away",
+  "title": "Take, O Take Those Lips Away",
+  "aliases": [
+    "take those lips away"
+  ],
+  "ppq": 480,
+  "tempoMap": [
+    {
+      "tick": 0,
+      "bpm": 94.0
+    }
+  ],
+  "endTick": 5760,
+  "composer": "Amy Beach",
+  "language": "en",
+  "source": "https://raw.githubusercontent.com/OpenScore/Lieder/38c5db510224d9facdc4b08d741fc788cfb58ea8/scores/Beach%2C_Amy/3_Shakespeare_Songs%2C_Op.37/2_Take%2C_O_Take_those_Lips_Away/lc6564767.mxl",
+  "rights": "OpenScore (CC0), MusicXML transcription. Music by Amy Beach, text by William Shakespeare.",
+  "edition": "Op. 37 \u00b7 vocal excerpt through m. 5",
+  "parts": [
+    {
+      "id": "lead",
+      "label": "Written voice",
+      "body": "female",
+      "events": [
+        {
+          "start": 0,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "Take,",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 480,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "O",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 720,
+          "duration": 480,
+          "pitch": 74,
+          "lyric": "take",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 1200,
+          "duration": 240,
+          "pitch": 72,
+          "lyric": "those",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 1440,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "lips",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 1680,
+          "duration": 240,
+          "pitch": 64,
+          "lyric": "",
+          "continuation": true,
+          "joinPrevious": false
+        },
+        {
+          "start": 1920,
+          "duration": 240,
+          "pitch": 66,
+          "lyric": "a",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 2160,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "way,",
+          "continuation": false,
+          "joinPrevious": true
+        },
+        {
+          "start": 3120,
+          "duration": 240,
+          "pitch": 66,
+          "lyric": "That",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 3360,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "so",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 3600,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "sweet",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 4080,
+          "duration": 240,
+          "pitch": 69,
+          "lyric": "ly",
+          "continuation": false,
+          "joinPrevious": true
+        },
+        {
+          "start": 4560,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "were",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 4800,
+          "duration": 240,
+          "pitch": 72,
+          "lyric": "for",
+          "continuation": false,
+          "joinPrevious": false
+        },
+        {
+          "start": 5040,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "sworn;",
+          "continuation": false,
+          "joinPrevious": true
+        },
+        {
+          "start": 5520,
+          "duration": 240,
+          "pitch": 75,
+          "lyric": "",
+          "continuation": true,
+          "joinPrevious": false
+        }
+      ]
+    }
+  ],
+  "lyricsAvailability": "note-linked"
+}
