@@ -7,6 +7,7 @@ import "./ui/styles.css";
 import "./choir.css";
 
 import {bundledProvider,readAsset,secondsAt,type WrittenScore,type Song,type Part,type Body} from "./library";
+import {KaraokeDiscovery} from "./KaraokeDiscovery";
 import {Discovery} from "./Discovery";
 import {renderPart} from "./renderer";
 const savedKey="chorus-room:scores:v1";
@@ -85,6 +86,7 @@ function Studio({songs,Head}:Exclude<typeof mod,{error:string}>){
      <form onSubmit={submit}><label htmlFor="trackSearch">Search scores</label><div className="cr-search"><input id="trackSearch" value={q} onChange={e=>{setQ(e.target.value);setFindErr("")}} placeholder="Search by title or composer"/><button type="submit" className="cr-fill">Search</button></div></form>
      <h3>Your library</h3><div className="cr-catalog">{results.map(s=><button type="button" key={s.id} onClick={()=>selectSong(s)} aria-pressed={s.id===active.id}><strong>{s.title}</strong><small>{s.composer} · {s.edition}</small></button>)}</div>
      {(!results.length||findErr)&&<p className="cr-error" role="status">{findErr||"Not in the library"}</p>}
+     <KaraokeDiscovery query={q} onSave={saveSong}/>
      <Discovery query={q} onSave={saveSong}/>
    </section>
    <section className="cr-stage" aria-label="Cast">

@@ -27,12 +27,12 @@ try{
  for(let n=0;n<2;n++){await page.getByRole('button',{name:'+ Add singer'}).click();await ready()}
  await page.getByRole('button',{name:'▶ Play'}).click();await page.waitForFunction(()=>parseFloat(document.querySelector('output').textContent)>.4);
  await page.getByRole('button',{name:'Pause',exact:true}).click();
- const q=page.getByLabel('Search scores');await q.fill('x-no-such-score');assert.equal(await page.locator('.cr-discover [role=status]').innerText(),'0 matching editions');
- await q.fill('Crazy Jane');const result=page.locator('.cr-discover button').filter({hasText:'Harriett Abrams'}).first();await result.waitFor();
+ const q=page.getByLabel('Search scores');await q.fill('x-no-such-score');assert.equal(await page.locator('.cr-discover:not(.cr-karaoke) [role=status]').innerText(),'0 matching editions');
+ await q.fill('Crazy Jane');const result=page.locator('.cr-discover:not(.cr-karaoke) button').filter({hasText:'Harriett Abrams'}).first();await result.waitFor();
  // Supply the exact pinned source fixture when running offline.
  if(process.env.SCORE_FIXTURE)await page.route('**/api/score?*',route=>route.fulfill({path:process.env.SCORE_FIXTURE,headers:{'Access-Control-Allow-Origin':'*'}}));
- await result.click();await page.locator('.cr-discover fieldset, .cr-discover [role=alert]').waitFor({timeout:60000});
- assert.equal(await page.locator('.cr-discover [role=alert]').count(),0,await page.locator('.cr-discover').innerText());
+ await result.click();await page.locator('.cr-discover:not(.cr-karaoke) fieldset, .cr-discover:not(.cr-karaoke) [role=alert]').waitFor({timeout:60000});
+ assert.equal(await page.locator('.cr-discover:not(.cr-karaoke) [role=alert]').count(),0,await page.locator('.cr-discover:not(.cr-karaoke)').innerText());
  await page.getByRole('button',{name:'Add to my library'}).click();await ready();
  assert.equal(await page.locator('.cr-stagehead h2').innerText(),'Crazy Jane');
  await page.getByRole('button',{name:'▶ Play'}).click();await page.waitForFunction(()=>parseFloat(document.querySelector('output').textContent)>.4);

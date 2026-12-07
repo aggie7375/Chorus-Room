@@ -1,4 +1,5 @@
 import {initChimera,chimeraModule} from './wasm/chimera';
+import {karaokeSyllables} from './karaoke-syllables';
 import {writeGestures} from './wasm/wire';
 import {telemetryLength} from './worklet/telemetry';
 import {secondsAt,type Body,type WrittenPart,type WrittenScore} from './library';
@@ -19,7 +20,7 @@ async function render(sheet:WrittenScore,part:WrittenPart,preset:Body){
   else if(note.joinPrevious&&words.length)words[words.length-1]+=note.lyric;
   else words.push(note.lyric);
  }
- const syllables=lyricsToSyllables(words.join(' '));
+ const syllables=sheet.id.startsWith('karaoke-')?karaokeSyllables(part.events,lyricsToSyllables):lyricsToSyllables(words.join(' '));
  if(syllables.length!==part.events.length)throw Error('English pronunciation does not fit the written syllables. Import this edition using “Sing on la”.');
  const gestures:Gesture[]=[];
  let phrase:SungNote[]=[],onset=0,previousEnd=-1,release=0;
