@@ -12,6 +12,7 @@ const run=(cmd,args,cwd=root)=>execFileSync(cmd,args,{cwd,stdio:'inherit'});
 if(!existsSync(archive))run('curl',['-fLsS','--retry','3','-o',archive,'https://codeload.github.com/jamesondh/chimera-vocal-synth/tar.gz/'+rev]);
 if(createHash('sha256').update(readFileSync(archive)).digest('hex')!=='60290da9d97e086121675125b1eb35dbde61fcccb99aa2e4271b3ecd4e8a11f9')throw Error('Pinned engine archive checksum mismatch. Remove .chimera.tar.gz and retry.');
 mkdirSync(work,{recursive:true});
+for(const folder of ['src','public'])rmSync(join(work,folder),{recursive:true,force:true});
 run('tar',['-xzf',archive,'--strip-components=1','-C',work]);
 for(const name of ['src','public','index.html'])cpSync(join(root,name),join(work,name),{recursive:true});
 cpSync(join(root,'src/DuetPage.tsx'),join(work,'src/ui/components/DuetPage.tsx'));

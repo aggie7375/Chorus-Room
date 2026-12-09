@@ -1,64 +1,81 @@
 # Chorus Room
 
-A singing-head studio for the browser. Search for a song, cast up to three voices, and watch each CHIMERA head perform its own part.
+A studio for singing heads, powered by Jameson Hodge’s CHIMERA.
 
-![Three CHIMERA vocal tract heads in the Chorus Room studio](docs/studio.png)
+![Auld Lang Syne performed by three independently cast CHIMERA heads](docs/studio.png)
 
-## Try a song
+## Auld Lang Syne
 
-1. Search **Twinkle** in **Your library**. Press **Play**, then **Add singer** to cast a lower harmony and a “doo” response.
-2. Search **Never Gonna Give You Up**, **Take on Me**, or **Hello** in **Popular songs with lyrics**. Choose a community edition, then **Add song with lyrics**. The words and melody arrive together and CHIMERA sings the written syllables.
-3. Search **Crazy Jane** and choose the Harriett Abrams edition in **Discover in OpenScore**. Chorus Room downloads the score and identifies the written vocal lines.
-4. Choose up to three lines and a pronunciation mode. **Add to my library** saves the arrangement in this browser and opens it on stage. Press **Play** when the voices finish rendering.
+The studio currently contains one complete arrangement. It sings all five Burns verses with the chorus after every verse, about **3 minutes 39 seconds** including the engine’s opening and release.
 
-The local library starts with seven arrangements across six titles. **Popular songs with lyrics** searches a pinned index of 747 community karaoke editions from razzertronic/usdx-songs. Song data is retrieved on selection and saved in the browser. Catalog presence does not promise that an edition is accurate or supported. The current renderer supports English, monophonic pitched vocal lines and 40-second excerpts. The discovery index covers **1,462 MusicXML editions** from a pinned OpenScore Lieder snapshot. Search and saved arrangements stay in the browser. Opening a discovery result retrieves that edition from GitHub through the site’s score endpoint. The repository stores community catalog metadata. Retrieved community lyric and note files stay out of this repository. Returning to an imported song uses the saved notes.
+| Part | Performance |
+| --- | --- |
+| Lead melody · Alto | The familiar traditional tune, with the full Scots text and note-linked syllables |
+| Lower harmony · Baritone | Separately written chord tones, with longer notes sung on “ah” and “ooh” |
+| Backing response · Treble | Short “auld lang syne” answers, with rests between entrances |
 
-## Deploy on Vercel
+The harmony changes its interval beneath the tune. The response enters after the opening phrase. Each part has its own native CHIMERA audio recording and articulatory telemetry, and each head reads the track assigned to it.
 
-Import this GitHub repository into a new Vercel project, keep the project root at the repository root, and choose Node.js 22.12 or later. The checked-in configuration uses **Vite**, runs **npm ci** and **npm run build**, and serves **dist**. The app needs no API keys. A small Vercel function retrieves catalog scores from GitHub. Building downloads the pinned upstream source and verifies its SHA-256 digest. CHIMERA's compiled WebAssembly engine ships in this repository.
+## Play and cast
+
+Press **Play** to hear the complete trio. Use **Solo**, then **Play**, to listen to one part. **Hear all parts** returns to the ensemble.
+
+Change a singer’s **Part** menu to swap assignments. Each active singer has a different part. Remove singers for a duet or solo, and use **Add singer** to restore a missing part. Each written part has its own fixed voice. Cast and solo changes return playback to the beginning.
+
+The position slider seeks within the full performance. **Jump to** moves directly to any verse or chorus, and the lyrics panel follows that section. The restart button returns to the opening. Paused, resting and muted heads close their mouths.
 
 ## Run locally
 
-With Node.js 22.12+, npm, curl and tar, use Vercel’s local runner to include the score endpoint. It may prompt you to link a Vercel project.
+Requires Node.js 22.12 or later, npm, curl and tar.
 
 ```sh
 npm ci
-npx vercel dev
+npm run dev
 ```
 
-For the production build and a static preview of saved songs:
+For the production build:
 
 ```sh
 npm run build
 npm run preview
 ```
 
-To run the browser smoke test against the build, set `CHROME_BIN` to a Chromium executable and run `node tests/studio.mjs`. The test imports a real edition, checks a nonzero playback signal, reloads the saved arrangement, and checks a narrow viewport.
+## Deploy on Vercel
 
-## Working with scores
+Import this repository with the repository root as the project root. The included configuration selects Vite, installs with `npm ci`, builds with `npm run build`, and serves `dist`. Choose Node.js 22.12 or later.
 
-| Feature | Behavior |
-| --- | --- |
-| Karaoke | UltraStar notes include pitch, timing and a lyric syllable per note. The importer retains written syllables and vowel continuations. Unsupported rap, freestyle, duet, relative timing, overlapping notes and non-English editions produce an error. |
-| Written parts | Imports monophonic vocal lines, including separate MusicXML voices. Instrumental accompaniment is excluded. |
-| Playable extent | Imports complete notes in the first 40 seconds after the first vocal entrance, in written measure order. Repeats and jumps are played through once. |
-| Lyrics | **Sing on la** works across languages. **English lyrics** uses the score’s syllables and CHIMERA’s English pronunciation dictionary. An incompatible syllable count produces an error. |
-| Casting | Assign a written line and voice independently to each head. A repeated line doubles in unison. The three traditional trio arrangements include authored harmony and response lines. |
-| Transport | Play, pause, seek or restart the shared Web Audio clock. Editing the cast restarts the arrangement. |
-| Compatibility | The importer checks edition rights and usable vocal lines. Some indexed editions have unsupported vocal chords, transposition or notation. Titles outside the catalog produce an empty result. |
+The site serves the score and all three full-length performances as static assets. It needs no API keys. Its build downloads the pinned CHIMERA source and verifies the archive checksum. The compiled engine is included in `vendor/chimera.wasm`.
 
-## Project map
+## Arrangement and rendering
 
-- `src/karaoke.ts` parses UltraStar note and lyric timing. `src/KaraokeDiscovery.tsx` provides song search, preview and import.
-- `api/karaoke.js` retrieves only selected editions from the pinned community index.
-- `api/score.js` retrieves only scores present in the pinned index.
-- `src/Discovery.tsx` and `src/score-import.ts` search editions, read compressed MusicXML and select vocal lines.
-- `src/library.ts` defines the tick-based score, tempo map and local provider.
-- `src/render.worker.ts` runs CHIMERA’s singing planner and vocal engine off the UI thread, generating both PCM audio and CHTL articulation data.
-- `src/choir.tsx` mixes the separate stems and sends each track to its matching 3D head.
-- `public/choir/` holds the seven starter scores. `scripts/index-openscore.py` refreshes the discovery index from its pinned source.
-- `scripts/studio.mjs` assembles the site from the studio sources and pinned upstream engine. The native rendering utilities and score fixtures are also included for score preparation.
+`scripts/auld-lang-syne.py` is the readable arrangement source. It writes the version 1 score under `public/choir/auld-lang-syne/`, with a tempo map, 480 ticks per quarter note, per-note pitch and duration, lyric syllables, vowel continuations, source credits and ten form sections.
+
+The lead uses the traditional melody in G, with same-pitch subdivisions where extra verse syllables require them. The text follows the five Burns verses, using the common first-verse wording and “my dear” refrain. The lower harmony and response are original studio parts. Scots words retain their written spelling, with pronunciation hints for CHIMERA’s English front end. Pronunciation is approximate.
+
+To prepare new native renders after changing the arrangement:
+
+```sh
+python3 scripts/auld-lang-syne.py
+npm run build
+node scripts/prepare-render.mjs
+CHIMERA_CLI=/path/to/chimera python3 scripts/render-auld.py
+npm run build
+```
+
+Use the native CLI built from the pinned CHIMERA revision linked below. Rendering requires ffmpeg. Temporary syllable inputs, WAVs and full-rate telemetry stay in the ignored `.render-input/` folder. The site ships mono MP3 stems and gzip-compressed CHTL v1 telemetry. Every second original native frame is retained, giving 31.25 Hz articulation playback with all telemetry fields preserved.
+
+## Verification
+
+`python3 scripts/audit-auld.py` checks the complete form, distinct part timelines, rests, audio duration and RMS, native pitch against written notes, telemetry headers and clock coverage. It requires Python, NumPy and ffmpeg.
+
+After `npm run build`, set `CHROME_BIN` to a Chromium executable and run `node tests/studio.mjs`. This exercises the normal interface, compares each audible solo against independently decoded source audio, changes every assignment, checks all three head clocks, plays the complete song to its end, seeks to the final verse, and checks a narrow viewport.
+
+## Adding a song
+
+Songs are curated individually. Every addition must include the complete requested form, named written vocal parts, and separate audio and telemetry for those parts. Check each part in isolation and in the ensemble, including casting, rests, seeking and the final cadence. Record the exact form, source and remaining limits.
 
 ## Credits
 
-Jameson Hodge’s [CHIMERA](https://github.com/jamesondh/chimera-vocal-synth/tree/30f0e9377bfe58ef5c90a3efe5e08bbfd3eb04ef) supplies the physical voice model, singing planner and anatomical head renderer. See [LICENSE](LICENSE). The score catalog comes from the [OpenScore Lieder Corpus](https://github.com/OpenScore/Lieder/tree/38c5db510224d9facdc4b08d741fc788cfb58ea8), whose transcriptions are released under [CC0](fixtures/OpenScore-CC0.txt). Each imported arrangement retains a link to its edition. The additional community karaoke index points to [razzertronic/usdx-songs](https://github.com/razzertronic/usdx-songs/tree/e278c5851844b88734eaab0dcb34a3218a77e5f1). Its song metadata is indexed for lookup, and third-party rights remain with their holders. The community catalog is separate from OpenScore’s CC0 transcriptions. Bundled font, dictionary and dependency notices are listed in [notices](notices/).
+Jameson Hodge’s [CHIMERA](https://github.com/jamesondh/chimera-vocal-synth/tree/30f0e9377bfe58ef5c90a3efe5e08bbfd3eb04ef) supplies the physical voice model, singing planner and anatomical head renderer. See [LICENSE](LICENSE) and [dependency notices](notices/).
+
+Auld Lang Syne’s traditional melody and Robert Burns’s text are public domain. References for the [Burns verses](https://en.wikisource.org/wiki/The_Poetical_Works_of_Robert_Burns/Auld_Lang_Syne) and [traditional melody and lyric variants](https://en.wikipedia.org/wiki/Auld_Lang_Syne) are also retained in the score. The studio harmony and response arrangement are supplied under MIT.

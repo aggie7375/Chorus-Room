@@ -14,6 +14,7 @@
  * `melody` (the melody file it was rendered from) writes its words at its mouth, and the show's
  * `spell` ({"owr": "our"}) writes a syllable spelled for the dictionary as it should read.
  */
+import { REST_ARTIC } from "../render/anatomy3d.ts";
 import { useEffect, useRef, useState } from "react";
 import { AnatomyView3D, type HeadFeed } from "./AnatomyView3D.tsx";
 import { Screen } from "./Screen.tsx";
@@ -151,9 +152,11 @@ export function DuetPage(props: { id: string }) {
 }
 
 /** one voice's head; the last of several turns to face the others */
-export function Head(props: { name: string; track: TeleTrack; words: SungWords | null; show: ShowFile; transport: Transport; facing: 1 | -1 }) {
+export function Head(props: { name: string; track: TeleTrack; words: SungWords | null; show: ShowFile; transport: Transport; facing: 1 | -1; muted?: boolean }) {
   const { track, show, transport, words } = props;
   const feedRef = useRef<HeadFeed | null>(null);
+  const audible = useRef(!props.muted);
+  audible.current = !props.muted;
   // the syllable at the mouth, written on the side the face looks to
   const overlayRef = useRef<OverlayFn | undefined>(undefined);
   if (words && !overlayRef.current) overlayRef.current = mouthWords(() => wordAt(words, transport.time()), V.green, props.facing);
@@ -174,7 +177,7 @@ export function Head(props: { name: string; track: TeleTrack; words: SungWords |
         const i = track.indexAt(t);
         const msg = track.message(i, beatStep(t));
         // paused: the head keeps its shape, the voice and the face come to rest
-        if (!transport.isPlaying) return { tele: null, artic: VoiceModel.articFromArray(msg.t.artic), epoch: transport.epoch };
+        if (!transport.isPlaying || !audible.current || (msg.t.outRms < 0.00005 && msg.t.pLung < 0.1)) return { tele: null, artic: REST_ARTIC, epoch: transport.epoch };
         return { tele: msg, artic: VoiceModel.articFromArray(msg.t.artic), epoch: transport.epoch };
       },
     };

@@ -3,3 +3,4 @@ node_modules/
 .chimera.tar.gz
 dist/
 .vercel/
+.render-input/

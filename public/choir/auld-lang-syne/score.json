@@ -1,0 +1,3918 @@
+{
+  "version": 1,
+  "id": "auld-lang-syne",
+  "title": "Auld Lang Syne",
+  "normalizedTitle": "auld lang syne",
+  "aliases": [
+    "old lang syne"
+  ],
+  "composer": "Traditional \u00b7 words by Robert Burns",
+  "language": "sco",
+  "edition": "Complete five-verse trio",
+  "ppq": 480,
+  "tempoMap": [
+    {
+      "tick": 0,
+      "bpm": 88
+    }
+  ],
+  "endTick": 153600,
+  "parts": [
+    {
+      "id": "lead",
+      "label": "Lead melody",
+      "body": "female",
+      "description": "All five verses and choruses, with the familiar tune.",
+      "events": [
+        {
+          "start": 0,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "Should",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 480,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 1200,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ac",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 1440,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "quain",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 1920,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "tance",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 2400,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "be",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 3120,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "for",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 3360,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "got",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 3840,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "And",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 4320,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "ne",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 5040,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ver",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 5280,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "brought",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 5760,
+          "duration": 480,
+          "pitch": 74,
+          "lyric": "to",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 6240,
+          "duration": 1440,
+          "pitch": 76,
+          "lyric": "mind",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 7680,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "Should",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 8160,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 8880,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "ac",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 9120,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "quain",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 9600,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "tance",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 10080,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "be",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 10800,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "for",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 11040,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "got",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 11520,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "And",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 12000,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 12720,
+          "duration": 240,
+          "pitch": 64,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 12960,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 13440,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 13920,
+          "duration": 1440,
+          "pitch": 67,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 15360,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 15840,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 16560,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 16800,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 17280,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 17760,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 18480,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "my",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 18720,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "dear",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 19200,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 19680,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 20400,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 20640,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 21120,
+          "duration": 480,
+          "pitch": 74,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 21600,
+          "duration": 1440,
+          "pitch": 76,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 23040,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "We'll",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 23520,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "tak",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "take"
+        },
+        {
+          "start": 24240,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "a",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 24480,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "cup",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 24960,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "o'",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "of"
+        },
+        {
+          "start": 25440,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "kind",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 26160,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ness",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 26400,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "yet",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 26880,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 27360,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 28080,
+          "duration": 240,
+          "pitch": 64,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 28320,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 28800,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 29280,
+          "duration": 1440,
+          "pitch": 67,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 30720,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "We",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 31200,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "twa",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "two"
+        },
+        {
+          "start": 31920,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "hae",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "hay"
+        },
+        {
+          "start": 32160,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "run",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 32640,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "a",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 33120,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "bout",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 33840,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "the",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 34080,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "braes",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "brays"
+        },
+        {
+          "start": 34560,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "And",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 35040,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "pu'd",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "pulled"
+        },
+        {
+          "start": 35760,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "the",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 36000,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "go",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "go wins"
+        },
+        {
+          "start": 36480,
+          "duration": 480,
+          "pitch": 74,
+          "lyric": "wans",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 36960,
+          "duration": 1440,
+          "pitch": 76,
+          "lyric": "fine",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 38400,
+          "duration": 240,
+          "pitch": 76,
+          "lyric": "But",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 38640,
+          "duration": 240,
+          "pitch": 76,
+          "lyric": "we've",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 38880,
+          "duration": 360,
+          "pitch": 74,
+          "lyric": "wan",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "wandered"
+        },
+        {
+          "start": 39240,
+          "duration": 360,
+          "pitch": 74,
+          "lyric": "der'd",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 39600,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "mo",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "many"
+        },
+        {
+          "start": 39840,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "ny",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 40320,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "a",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 40800,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "wea",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 41520,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ry",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 41760,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "foot",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 42240,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "Sin",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 42720,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 43440,
+          "duration": 240,
+          "pitch": 64,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 43680,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 44160,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 44640,
+          "duration": 1440,
+          "pitch": 67,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 46080,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 46560,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 47280,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 47520,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 48000,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 48480,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 49200,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "my",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 49440,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "dear",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 49920,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 50400,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 51120,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 51360,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 51840,
+          "duration": 480,
+          "pitch": 74,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 52320,
+          "duration": 1440,
+          "pitch": 76,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 53760,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "We'll",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 54240,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "tak",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "take"
+        },
+        {
+          "start": 54960,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "a",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 55200,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "cup",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 55680,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "o'",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "of"
+        },
+        {
+          "start": 56160,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "kind",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 56880,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ness",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 57120,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "yet",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 57600,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 58080,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 58800,
+          "duration": 240,
+          "pitch": 64,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 59040,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 59520,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 60000,
+          "duration": 1440,
+          "pitch": 67,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 61440,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "We",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 61920,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "twa",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "two"
+        },
+        {
+          "start": 62640,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "hae",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "hay"
+        },
+        {
+          "start": 62880,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "paid",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "paddled"
+        },
+        {
+          "start": 63360,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "l't",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 63840,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "i'",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "in"
+        },
+        {
+          "start": 64560,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "the",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 64800,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "burn",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 65280,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "From",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 65760,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "mor",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "morning"
+        },
+        {
+          "start": 66480,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "nin",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 66720,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "sun",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 67200,
+          "duration": 480,
+          "pitch": 74,
+          "lyric": "till",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 67680,
+          "duration": 1440,
+          "pitch": 76,
+          "lyric": "dine",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 69120,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "But",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 69600,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "seas",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 70320,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "be",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 70560,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "tween",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 71040,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "us",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 71520,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "braid",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 72240,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "hae",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "hay"
+        },
+        {
+          "start": 72480,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "roar'd",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "roared"
+        },
+        {
+          "start": 72960,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "Sin",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 73440,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 74160,
+          "duration": 240,
+          "pitch": 64,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 74400,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 74880,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 75360,
+          "duration": 1440,
+          "pitch": 67,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 76800,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 77280,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 78000,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 78240,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 78720,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 79200,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 79920,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "my",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 80160,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "dear",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 80640,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 81120,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 81840,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 82080,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 82560,
+          "duration": 480,
+          "pitch": 74,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 83040,
+          "duration": 1440,
+          "pitch": 76,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 84480,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "We'll",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 84960,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "tak",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "take"
+        },
+        {
+          "start": 85680,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "a",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 85920,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "cup",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 86400,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "o'",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "of"
+        },
+        {
+          "start": 86880,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "kind",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 87600,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ness",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 87840,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "yet",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 88320,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 88800,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 89520,
+          "duration": 240,
+          "pitch": 64,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 89760,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 90240,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 90720,
+          "duration": 1440,
+          "pitch": 67,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 92160,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "And",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 92640,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "here's",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 93360,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "a",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 93600,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "hand",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 94080,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "my",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 94560,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "trus",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 95280,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ty",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 95520,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "fiere",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "fear"
+        },
+        {
+          "start": 96000,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "And",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 96480,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "gie's",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "gives"
+        },
+        {
+          "start": 97200,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "a",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 97440,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "hand",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 97920,
+          "duration": 480,
+          "pitch": 74,
+          "lyric": "o'",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "of"
+        },
+        {
+          "start": 98400,
+          "duration": 1440,
+          "pitch": 76,
+          "lyric": "thine",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 99840,
+          "duration": 240,
+          "pitch": 76,
+          "lyric": "And",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 100080,
+          "duration": 240,
+          "pitch": 76,
+          "lyric": "we'll",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 100320,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "tak",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "take"
+        },
+        {
+          "start": 101040,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "a",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 101280,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "right",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 101760,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "guid",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "good"
+        },
+        {
+          "start": 102240,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "wil",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "willie"
+        },
+        {
+          "start": 102960,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "lie",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 103200,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "waught",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "wot"
+        },
+        {
+          "start": 103680,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 104160,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 104880,
+          "duration": 240,
+          "pitch": 64,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 105120,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 105600,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 106080,
+          "duration": 1440,
+          "pitch": 67,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 107520,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 108000,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 108720,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 108960,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 109440,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 109920,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 110640,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "my",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 110880,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "dear",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 111360,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 111840,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 112560,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 112800,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 113280,
+          "duration": 480,
+          "pitch": 74,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 113760,
+          "duration": 1440,
+          "pitch": 76,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 115200,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "We'll",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 115680,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "tak",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "take"
+        },
+        {
+          "start": 116400,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "a",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 116640,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "cup",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 117120,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "o'",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "of"
+        },
+        {
+          "start": 117600,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "kind",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 118320,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ness",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 118560,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "yet",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 119040,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 119520,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 120240,
+          "duration": 240,
+          "pitch": 64,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 120480,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 120960,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 121440,
+          "duration": 1440,
+          "pitch": 67,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 122880,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "And",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 123360,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "sure",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 124080,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ly",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 124320,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "ye'll",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 124800,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "be",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 125280,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "your",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 126000,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "pint-",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "pint stow"
+        },
+        {
+          "start": 126240,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "stowp",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 126720,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "And",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 127200,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "sure",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 127920,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ly",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 128160,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "I'll",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 128640,
+          "duration": 480,
+          "pitch": 74,
+          "lyric": "be",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 129120,
+          "duration": 1440,
+          "pitch": 76,
+          "lyric": "mine",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 130560,
+          "duration": 240,
+          "pitch": 76,
+          "lyric": "And",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 130800,
+          "duration": 240,
+          "pitch": 76,
+          "lyric": "we'll",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 131040,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "tak",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "take"
+        },
+        {
+          "start": 131760,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "a",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 132000,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "cup",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 132480,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "o'",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "of"
+        },
+        {
+          "start": 132960,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "kind",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 133680,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ness",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 133920,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "yet",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 134400,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 134880,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 135600,
+          "duration": 240,
+          "pitch": 64,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 135840,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 136320,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 136800,
+          "duration": 1440,
+          "pitch": 67,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 138240,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 138720,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 139440,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 139680,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 140160,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 140640,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 141360,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "my",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 141600,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "dear",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 142080,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 142560,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 143280,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 143520,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 144000,
+          "duration": 480,
+          "pitch": 74,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 144480,
+          "duration": 1440,
+          "pitch": 76,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        },
+        {
+          "start": 145920,
+          "duration": 480,
+          "pitch": 76,
+          "lyric": "We'll",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 146400,
+          "duration": 720,
+          "pitch": 74,
+          "lyric": "tak",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "take"
+        },
+        {
+          "start": 147120,
+          "duration": 240,
+          "pitch": 71,
+          "lyric": "a",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 147360,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "cup",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 147840,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "o'",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "of"
+        },
+        {
+          "start": 148320,
+          "duration": 720,
+          "pitch": 69,
+          "lyric": "kind",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 149040,
+          "duration": 240,
+          "pitch": 67,
+          "lyric": "ness",
+          "joinPrevious": true,
+          "continuation": false
+        },
+        {
+          "start": 149280,
+          "duration": 480,
+          "pitch": 69,
+          "lyric": "yet",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 149760,
+          "duration": 480,
+          "pitch": 71,
+          "lyric": "For",
+          "joinPrevious": false,
+          "continuation": false
+        },
+        {
+          "start": 150240,
+          "duration": 720,
+          "pitch": 67,
+          "lyric": "auld",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "old"
+        },
+        {
+          "start": 150960,
+          "duration": 240,
+          "pitch": 64,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 151200,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "long"
+        },
+        {
+          "start": 151680,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "",
+          "joinPrevious": false,
+          "continuation": true
+        },
+        {
+          "start": 152160,
+          "duration": 1440,
+          "pitch": 67,
+          "lyric": "syne",
+          "joinPrevious": false,
+          "continuation": false,
+          "pronunciation": "sign"
+        }
+      ]
+    },
+    {
+      "id": "harmony",
+      "label": "Lower harmony",
+      "body": "male",
+      "description": "Longer chord tones beneath the melody, sung on ah and ooh.",
+      "events": [
+        {
+          "start": 480,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 1440,
+          "duration": 960,
+          "pitch": 62,
+          "lyric": "ooh"
+        },
+        {
+          "start": 2400,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 3360,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ooh"
+        },
+        {
+          "start": 4320,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 5280,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 6240,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 7200,
+          "duration": 960,
+          "pitch": 64,
+          "lyric": "ooh"
+        },
+        {
+          "start": 8160,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 9120,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 10080,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ah"
+        },
+        {
+          "start": 11040,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 12000,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 12960,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 13920,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 14880,
+          "duration": 480,
+          "pitch": 59,
+          "lyric": "ooh"
+        },
+        {
+          "start": 15840,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 16800,
+          "duration": 960,
+          "pitch": 62,
+          "lyric": "ooh"
+        },
+        {
+          "start": 17760,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 18720,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ooh"
+        },
+        {
+          "start": 19680,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 20640,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 21600,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 22560,
+          "duration": 960,
+          "pitch": 64,
+          "lyric": "ooh"
+        },
+        {
+          "start": 23520,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 24480,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 25440,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ah"
+        },
+        {
+          "start": 26400,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 27360,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 28320,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 29280,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 30240,
+          "duration": 480,
+          "pitch": 59,
+          "lyric": "ooh"
+        },
+        {
+          "start": 31200,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 32160,
+          "duration": 960,
+          "pitch": 62,
+          "lyric": "ooh"
+        },
+        {
+          "start": 33120,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 34080,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ooh"
+        },
+        {
+          "start": 35040,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 36000,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 36960,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 37920,
+          "duration": 960,
+          "pitch": 64,
+          "lyric": "ooh"
+        },
+        {
+          "start": 38880,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 39840,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 40800,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ah"
+        },
+        {
+          "start": 41760,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 42720,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 43680,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 44640,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 45600,
+          "duration": 480,
+          "pitch": 59,
+          "lyric": "ooh"
+        },
+        {
+          "start": 46560,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 47520,
+          "duration": 960,
+          "pitch": 62,
+          "lyric": "ooh"
+        },
+        {
+          "start": 48480,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 49440,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ooh"
+        },
+        {
+          "start": 50400,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 51360,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 52320,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 53280,
+          "duration": 960,
+          "pitch": 64,
+          "lyric": "ooh"
+        },
+        {
+          "start": 54240,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 55200,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 56160,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ah"
+        },
+        {
+          "start": 57120,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 58080,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 59040,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 60000,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 60960,
+          "duration": 480,
+          "pitch": 59,
+          "lyric": "ooh"
+        },
+        {
+          "start": 61920,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 62880,
+          "duration": 960,
+          "pitch": 62,
+          "lyric": "ooh"
+        },
+        {
+          "start": 63840,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 64800,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ooh"
+        },
+        {
+          "start": 65760,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 66720,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 67680,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 68640,
+          "duration": 960,
+          "pitch": 64,
+          "lyric": "ooh"
+        },
+        {
+          "start": 69600,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 70560,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 71520,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ah"
+        },
+        {
+          "start": 72480,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 73440,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 74400,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 75360,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 76320,
+          "duration": 480,
+          "pitch": 59,
+          "lyric": "ooh"
+        },
+        {
+          "start": 77280,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 78240,
+          "duration": 960,
+          "pitch": 62,
+          "lyric": "ooh"
+        },
+        {
+          "start": 79200,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 80160,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ooh"
+        },
+        {
+          "start": 81120,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 82080,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 83040,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 84000,
+          "duration": 960,
+          "pitch": 64,
+          "lyric": "ooh"
+        },
+        {
+          "start": 84960,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 85920,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 86880,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ah"
+        },
+        {
+          "start": 87840,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 88800,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 89760,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 90720,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 91680,
+          "duration": 480,
+          "pitch": 59,
+          "lyric": "ooh"
+        },
+        {
+          "start": 92640,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 93600,
+          "duration": 960,
+          "pitch": 62,
+          "lyric": "ooh"
+        },
+        {
+          "start": 94560,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 95520,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ooh"
+        },
+        {
+          "start": 96480,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 97440,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 98400,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 99360,
+          "duration": 960,
+          "pitch": 64,
+          "lyric": "ooh"
+        },
+        {
+          "start": 100320,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 101280,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 102240,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ah"
+        },
+        {
+          "start": 103200,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 104160,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 105120,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 106080,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 107040,
+          "duration": 480,
+          "pitch": 59,
+          "lyric": "ooh"
+        },
+        {
+          "start": 108000,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 108960,
+          "duration": 960,
+          "pitch": 62,
+          "lyric": "ooh"
+        },
+        {
+          "start": 109920,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 110880,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ooh"
+        },
+        {
+          "start": 111840,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 112800,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 113760,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 114720,
+          "duration": 960,
+          "pitch": 64,
+          "lyric": "ooh"
+        },
+        {
+          "start": 115680,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 116640,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 117600,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ah"
+        },
+        {
+          "start": 118560,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 119520,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 120480,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 121440,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 122400,
+          "duration": 480,
+          "pitch": 59,
+          "lyric": "ooh"
+        },
+        {
+          "start": 123360,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 124320,
+          "duration": 960,
+          "pitch": 62,
+          "lyric": "ooh"
+        },
+        {
+          "start": 125280,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 126240,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ooh"
+        },
+        {
+          "start": 127200,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 128160,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 129120,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 130080,
+          "duration": 960,
+          "pitch": 64,
+          "lyric": "ooh"
+        },
+        {
+          "start": 131040,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 132000,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 132960,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ah"
+        },
+        {
+          "start": 133920,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 134880,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 135840,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 136800,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 137760,
+          "duration": 480,
+          "pitch": 59,
+          "lyric": "ooh"
+        },
+        {
+          "start": 138720,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 139680,
+          "duration": 960,
+          "pitch": 62,
+          "lyric": "ooh"
+        },
+        {
+          "start": 140640,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 141600,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ooh"
+        },
+        {
+          "start": 142560,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 143520,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 144480,
+          "duration": 960,
+          "pitch": 60,
+          "lyric": "ah"
+        },
+        {
+          "start": 145440,
+          "duration": 960,
+          "pitch": 64,
+          "lyric": "ooh"
+        },
+        {
+          "start": 146400,
+          "duration": 960,
+          "pitch": 59,
+          "lyric": "ah"
+        },
+        {
+          "start": 147360,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ooh"
+        },
+        {
+          "start": 148320,
+          "duration": 960,
+          "pitch": 57,
+          "lyric": "ah"
+        },
+        {
+          "start": 149280,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 150240,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 151200,
+          "duration": 960,
+          "pitch": 54,
+          "lyric": "ooh"
+        },
+        {
+          "start": 152160,
+          "duration": 960,
+          "pitch": 55,
+          "lyric": "ah"
+        },
+        {
+          "start": 153120,
+          "duration": 480,
+          "pitch": 59,
+          "lyric": "ooh"
+        }
+      ]
+    },
+    {
+      "id": "response",
+      "label": "Backing response",
+      "body": "child",
+      "description": "Short answering phrases with silent gaps between entrances.",
+      "events": [
+        {
+          "start": 6240,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 6720,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 7200,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 13920,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 14400,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 14880,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 21600,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 22080,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 22560,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 29280,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 29760,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 30240,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 36960,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 37440,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 37920,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 44640,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 45120,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 45600,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 52320,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 52800,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 53280,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 60000,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 60480,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 60960,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 67680,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 68160,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 68640,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 75360,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 75840,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 76320,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 83040,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 83520,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 84000,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 90720,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 91200,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 91680,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 98400,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 98880,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 99360,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 106080,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 106560,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 107040,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 113760,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 114240,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 114720,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 121440,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 121920,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 122400,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 129120,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 129600,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 130080,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 136800,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 137280,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 137760,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 144480,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 144960,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 145440,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        },
+        {
+          "start": 152160,
+          "duration": 480,
+          "pitch": 62,
+          "lyric": "auld",
+          "pronunciation": "old"
+        },
+        {
+          "start": 152640,
+          "duration": 480,
+          "pitch": 64,
+          "lyric": "lang",
+          "pronunciation": "long"
+        },
+        {
+          "start": 153120,
+          "duration": 480,
+          "pitch": 67,
+          "lyric": "syne",
+          "pronunciation": "sign"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "label": "Verse 1",
+      "start": 0,
+      "end": 15360,
+      "lyrics": [
+        "Should auld acquaintance be forgot",
+        "And never brought to mind",
+        "Should auld acquaintance be forgot",
+        "And auld lang syne"
+      ]
+    },
+    {
+      "label": "Chorus 1",
+      "start": 15360,
+      "end": 30720,
+      "lyrics": [
+        "For auld lang syne my dear",
+        "For auld lang syne",
+        "We'll tak a cup o' kindness yet",
+        "For auld lang syne"
+      ]
+    },
+    {
+      "label": "Verse 2",
+      "start": 30720,
+      "end": 46080,
+      "lyrics": [
+        "We twa hae run about the braes",
+        "And pu'd the gowans fine",
+        "But we've wander'd mony a weary foot",
+        "Sin auld lang syne"
+      ]
+    },
+    {
+      "label": "Chorus 2",
+      "start": 46080,
+      "end": 61440,
+      "lyrics": [
+        "For auld lang syne my dear",
+        "For auld lang syne",
+        "We'll tak a cup o' kindness yet",
+        "For auld lang syne"
+      ]
+    },
+    {
+      "label": "Verse 3",
+      "start": 61440,
+      "end": 76800,
+      "lyrics": [
+        "We twa hae paidl't i' the burn",
+        "From mornin sun till dine",
+        "But seas between us braid hae roar'd",
+        "Sin auld lang syne"
+      ]
+    },
+    {
+      "label": "Chorus 3",
+      "start": 76800,
+      "end": 92160,
+      "lyrics": [
+        "For auld lang syne my dear",
+        "For auld lang syne",
+        "We'll tak a cup o' kindness yet",
+        "For auld lang syne"
+      ]
+    },
+    {
+      "label": "Verse 4",
+      "start": 92160,
+      "end": 107520,
+      "lyrics": [
+        "And here's a hand my trusty fiere",
+        "And gie's a hand o' thine",
+        "And we'll tak a right guid willie waught",
+        "For auld lang syne"
+      ]
+    },
+    {
+      "label": "Chorus 4",
+      "start": 107520,
+      "end": 122880,
+      "lyrics": [
+        "For auld lang syne my dear",
+        "For auld lang syne",
+        "We'll tak a cup o' kindness yet",
+        "For auld lang syne"
+      ]
+    },
+    {
+      "label": "Verse 5",
+      "start": 122880,
+      "end": 138240,
+      "lyrics": [
+        "And surely ye'll be your pint-stowp",
+        "And surely I'll be mine",
+        "And we'll tak a cup o' kindness yet",
+        "For auld lang syne"
+      ]
+    },
+    {
+      "label": "Chorus 5",
+      "start": 138240,
+      "end": 153600,
+      "lyrics": [
+        "For auld lang syne my dear",
+        "For auld lang syne",
+        "We'll tak a cup o' kindness yet",
+        "For auld lang syne"
+      ]
+    }
+  ],
+  "source": "Traditional melody; five Burns verses with the chorus after each verse. Common first-verse wording and \u201cmy dear\u201d refrain.",
+  "sources": [
+    {
+      "title": "Burns text, 1887 edition",
+      "url": "https://en.wikisource.org/wiki/The_Poetical_Works_of_Robert_Burns/Auld_Lang_Syne"
+    },
+    {
+      "title": "Traditional melody and common lyric variants",
+      "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+    }
+  ],
+  "rights": "Traditional melody and Burns text are public domain. Original studio harmony and response arrangement supplied under MIT. Scots words use pronunciation hints for the English voice engine."
+}
