@@ -20,22 +20,28 @@
     "endTick": 153600,
     "parts": [
       {
-        "id": "lead",
-        "label": "Lead melody",
+        "id": "alto",
+        "label": "Alto",
+        "voice": "Alto",
         "body": "female",
-        "description": "All five verses and choruses, with the familiar tune."
+        "vibrato": 35,
+        "description": "The complete lyrics on the familiar upper melody."
       },
       {
-        "id": "harmony",
-        "label": "Lower harmony",
+        "id": "middle",
+        "label": "Middle",
+        "voice": "Tenor",
         "body": "male",
-        "description": "Longer chord tones beneath the melody, sung on ah and ooh."
+        "vibrato": 25,
+        "description": "The complete lyrics on a separately written middle harmony."
       },
       {
-        "id": "response",
-        "label": "Backing response",
-        "body": "child",
-        "description": "Short answering phrases with silent gaps between entrances."
+        "id": "low",
+        "label": "Low",
+        "voice": "Bass",
+        "body": "male",
+        "vibrato": 18,
+        "description": "The complete lyrics on a moving bass harmony."
       }
     ],
     "sections": [
@@ -161,6 +167,6 @@
         "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
       }
     ],
-    "rights": "Traditional melody and Burns text are public domain. Original studio harmony and response arrangement supplied under MIT. Scots words use pronunciation hints for the English voice engine."
+    "rights": "Traditional melody and Burns text are public domain. Original three-part choir arrangement supplied under MIT. Scots words use pronunciation hints for the English voice engine."
   }
 ]

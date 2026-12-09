@@ -2,6 +2,7 @@
 import gzip
 import json
 import os
+import sys
 from pathlib import Path
 import struct
 import subprocess
@@ -11,6 +12,7 @@ CLI=Path(os.environ.get('CHIMERA_CLI',ROOT/'.engine/target/release/chimera'))
 score=json.loads((ROOT/'public/choir/auld-lang-syne/score.json').read_text())
 out=ROOT/'public/choir/auld-lang-syne'
 for part in score['parts']:
+    if len(sys.argv)>1 and part['id'] not in sys.argv[1:]:continue
     name=part['id'];temp=ROOT/'.render-input'/name
     subprocess.run([CLI,'render','notes',temp.with_suffix('.json'),temp.with_suffix('.wav'),part['body'],'--tele',temp.with_suffix('.tele')],check=True,cwd=ROOT)
     subprocess.run(['ffmpeg','-v','error','-y','-i',temp.with_suffix('.wav'),'-ac','1','-codec:a','libmp3lame','-b:a','96k',out/(name+'.mp3')],check=True)

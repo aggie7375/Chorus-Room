@@ -10,11 +10,11 @@ The studio currently contains one complete arrangement. It sings all five Burns 
 
 | Part | Performance |
 | --- | --- |
-| Lead melody · Alto | The familiar traditional tune, with the full Scots text and note-linked syllables |
-| Lower harmony · Baritone | Separately written chord tones, with longer notes sung on “ah” and “ooh” |
-| Backing response · Treble | Short “auld lang syne” answers, with rests between entrances |
+| Alto | The complete words on the familiar upper melody |
+| Middle · Tenor | The complete words on a separately written middle harmony |
+| Low · Bass | The complete words on a moving low harmony |
 
-The harmony changes its interval beneath the tune. The response enters after the opening phrase. Each part has its own native CHIMERA audio recording and articulatory telemetry, and each head reads the track assigned to it.
+All three voices sing every verse and chorus together. Their lyric syllables and note timings match, while their written pitch lines remain distinct. The harmonies change interval beneath the tune. Each part has its own native CHIMERA audio recording and articulatory telemetry, and each head reads the track assigned to it.
 
 ## Play and cast
 
@@ -50,7 +50,7 @@ The site serves the score and all three full-length performances as static asset
 
 `scripts/auld-lang-syne.py` is the readable arrangement source. It writes the version 1 score under `public/choir/auld-lang-syne/`, with a tempo map, 480 ticks per quarter note, per-note pitch and duration, lyric syllables, vowel continuations, source credits and ten form sections.
 
-The lead uses the traditional melody in G, with same-pitch subdivisions where extra verse syllables require them. The text follows the five Burns verses, using the common first-verse wording and “my dear” refrain. The lower harmony and response are original studio parts. Scots words retain their written spelling, with pronunciation hints for CHIMERA’s English front end. Pronunciation is approximate.
+The alto uses the traditional melody in G, with same-pitch subdivisions where extra verse syllables require them. The text follows the five Burns verses, using the common first-verse wording and “my dear” refrain. The tenor and bass harmonies are original studio parts. Each is written note by note against the melody, using the same complete lyric syllables. Scots words retain their written spelling, with pronunciation hints for CHIMERA’s English front end. Pronunciation is approximate.
 
 To prepare new native renders after changing the arrangement:
 
@@ -78,4 +78,4 @@ Songs are curated individually. Every addition must include the complete request
 
 Jameson Hodge’s [CHIMERA](https://github.com/jamesondh/chimera-vocal-synth/tree/30f0e9377bfe58ef5c90a3efe5e08bbfd3eb04ef) supplies the physical voice model, singing planner and anatomical head renderer. See [LICENSE](LICENSE) and [dependency notices](notices/).
 
-Auld Lang Syne’s traditional melody and Robert Burns’s text are public domain. References for the [Burns verses](https://en.wikisource.org/wiki/The_Poetical_Works_of_Robert_Burns/Auld_Lang_Syne) and [traditional melody and lyric variants](https://en.wikipedia.org/wiki/Auld_Lang_Syne) are also retained in the score. The studio harmony and response arrangement are supplied under MIT.
+Auld Lang Syne’s traditional melody and Robert Burns’s text are public domain. References for the [Burns verses](https://en.wikisource.org/wiki/The_Poetical_Works_of_Robert_Burns/Auld_Lang_Syne) and [traditional melody and lyric variants](https://en.wikipedia.org/wiki/Auld_Lang_Syne) are also retained in the score. The studio choir arrangement are supplied under MIT.

@@ -10,7 +10,6 @@ import './choir.css';
 
 type Stem={part:Part;track:TeleTrack;audio:AudioBuffer};
 const names=['Nova','Milo','Pip'];
-const voices={female:'Alto',male:'Baritone',child:'Treble'};
 function clock(seconds:number){
  const value=Math.floor(seconds);
  return Math.floor(value/60)+':'+String(value%60).padStart(2,'0');
@@ -22,7 +21,7 @@ function mix(transport:Transport,stems:Stem[]):AudioBuffer{
  stems.forEach((stem,index)=>{
   const audio=stem.audio.getChannelData(0);
   const pan=stems.length===1?0:(index/(stems.length-1)*2-1)*.4;
-  const gain={lead:1,harmony:.65,response:.8}[stem.part.id]??1;
+  const gain={alto:1,middle:.8,low:.75}[stem.part.id]??1;
   const leftGain=gain*Math.sqrt((1-pan)/2)/Math.sqrt(stems.length);
   const rightGain=gain*Math.sqrt((1+pan)/2)/Math.sqrt(stems.length);
   for(let i=0;i<audio.length;i++){left[i]+=audio[i]*leftGain;right[i]+=audio[i]*rightGain}
@@ -102,7 +101,7 @@ function Studio({song,Head}:Exclude<typeof boot,{error:string}>){
   <section className="cr-song" aria-label="Song">
    <h2>{song.title}</h2>
    <p>Five verses · Chorus after every verse · {clock(secondsAt(song,song.endTick))}</p>
-   <p>Cast the melody, lower harmony and answering phrases. Use Solo to hear what each part sings.</p>
+   <p>All three voices sing the full lyrics together, in alto, middle and low parts. Use Solo to hear what each part sings.</p>
   </section>
   <section className="cr-stage" aria-label="Cast">
    <div className="cr-stagehead"><h3>Your singers</h3><button className="cr-outline" disabled={seats.length>=3} onClick={addSinger}>+ Add singer</button></div>
@@ -116,7 +115,7 @@ function Studio({song,Head}:Exclude<typeof boot,{error:string}>){
      <div className="cr-singerhead"><span>{names[index]}</span>{seats.length>1&&<button aria-label={'Remove '+names[index]} onClick={()=>removeSinger(index)}>×</button>}</div>
      <div className="cr-view">{stem?<Head key={id} name={names[index]} track={stem.track} words={null} show={show} transport={transport} facing={index%2===0?1:-1} muted={muted}/>:<p role="status">Loading performance…</p>}</div>
      <label className="cr-role">Part<select aria-label={names[index]+' part'} value={id} onChange={event=>assign(index,event.target.value)}>{song.parts.map(part=><option key={part.id} value={part.id}>{part.label}</option>)}</select></label>
-     <p className="cr-part-description">{voices[part.body]} · {part.description}</p>
+     <p className="cr-part-description">{part.voice} · {part.description}</p>
      <div className="cr-audition"><button className="cr-outline" aria-label={'Solo '+names[index]} aria-pressed={solo===id} disabled={!ready} onClick={()=>audition(id)}>Solo</button><span className="cr-syllable" data-part={id}>{muted?'Muted':note?(note.continuation?'—':note.lyric):'Rest'}</span></div>
     </article>;
    })}</div>

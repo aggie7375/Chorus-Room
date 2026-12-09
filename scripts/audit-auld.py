@@ -41,16 +41,15 @@ for part in score['parts']:
   f0=frames[at,3]
   if f0>0:cents.append(abs(1200*np.log2(f0/(440*2**((event['pitch']-69)/12)))))
  assert np.median(cents)<70,(part['id'],cents)
- if part['id']=='response':
-  assert np.max(np.abs(pcm[:48000*7]))<.0001
-  assert frames[:int(7*rate/hop),6].max()<.0001
+
  report[part['id']]=dict(notes=len(events),firstBeat=events[0]['start']/score['ppq'],duration=round(audio_duration,3),rms=round(float(np.sqrt(np.mean(pcm**2))),4),medianPitchErrorCents=round(float(np.median(cents)),2),telemetryHz=rate/hop,body=[female,child])
 assert all(a!=b for i,a in enumerate(signatures) for b in signatures[i+1:])
-# The lower voice has a distinct rhythm and changing intervals beneath the lead.
-lead,harmony,response=score['parts']
-intervals=set()
-for event in harmony['events']:
- note=next((e for e in lead['events'] if e['start']<=event['start']<e['start']+e['duration']),None)
- if note:intervals.add(note['pitch']-event['pitch'])
+# All three sing the same complete syllables in time, on distinct written pitches.
+alto,middle,low=score['parts']
+alignment=lambda part:[(e['start'],e['duration'],e['lyric'],e.get('continuation',False),e.get('joinPrevious',False)) for e in part['events']]
+assert alignment(alto)==alignment(middle)==alignment(low)
+assert len(alto['events'])==284
+assert all(a['pitch']>m['pitch']>b['pitch'] for a,m,b in zip(alto['events'],middle['events'],low['events']))
+intervals={a['pitch']-m['pitch'] for a,m in zip(alto['events'],middle['events'])}
 assert len(intervals)>=5
-print(json.dumps(dict(fullScoreSeconds=round(duration,3),sections=10,changingLeadHarmonyIntervals=sorted(intervals),parts=report),indent=2))
+print(json.dumps(dict(fullScoreSeconds=round(duration,3),sections=10,changingAltoMiddleIntervals=sorted(intervals),parts=report),indent=2))

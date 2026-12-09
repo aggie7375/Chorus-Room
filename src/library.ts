@@ -13,6 +13,8 @@ export type Part={
  label:string;
  body:Body;
  description:string;
+ voice:string;
+ vibrato:number;
  events:NoteEvent[];
 };
 export type Section={label:string;start:number;end:number;lyrics:string[]};

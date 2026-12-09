@@ -40,16 +40,16 @@ PRONUNCIATION = {
  'willie':'willie', 'waught':'wot', 'pint-stowp':'pint stow', 'braes':'brays',
 }
 parts = [
- dict(id='lead',label='Lead melody',body='female',description='All five verses and choruses, with the familiar tune.',events=[]),
- dict(id='harmony',label='Lower harmony',body='male',description='Longer chord tones beneath the melody, sung on ah and ooh.',events=[]),
- dict(id='response',label='Backing response',body='child',description='Short answering phrases with silent gaps between entrances.',events=[]),
+ dict(id='alto',label='Alto',voice='Alto',body='female',vibrato=35,description='The complete lyrics on the familiar upper melody.',events=[]),
+ dict(id='middle',label='Middle',voice='Tenor',body='male',vibrato=25,description='The complete lyrics on a separately written middle harmony.',events=[]),
+ dict(id='low',label='Low',voice='Bass',body='male',vibrato=18,description='The complete lyrics on a moving bass harmony.',events=[]),
 ]
 sections=[]
 
 def add(part,start,pitch,beats,lyric,**extra):
     part['events'].append(dict(start=round(start*PPQ),duration=round(beats*PPQ),pitch=pitch,lyric=lyric,**extra))
 
-def phrase(start,notes,text):
+def phrase(part,start,notes,text):
     tokens=[]
     for word in text.split():
         pieces=word.split('|')
@@ -66,26 +66,43 @@ def phrase(start,notes,text):
     assert len(notes)==len(tokens),(text,len(notes),len(tokens))
     tick=start
     for (pitch,beats),(lyric,extra) in zip(notes,tokens):
-        add(parts[0],tick,pitch,beats,lyric,**extra);tick+=beats
+        add(part,tick,pitch,beats,lyric,**extra);tick+=beats
     assert tick==start+8
 
-# Chord-tone movement is independently written, with two long notes per bar.
-HARMONY=[(59,62),(60,57),(59,55),(60,64),(59,55),(57,54),(55,54),(55,59)]
+# Homophonic choir lines: all voices articulate the same words together.
+# Each pitch below is written against its corresponding melody note.
+MIDDLE_VERSE = [
+ [57,59,59,59,62,60,59,60],
+ [54,59,59,62,59,60],
+ [60,59,55,55,52,60,59,57],
+ [54,59,55,55,54,59],
+]
+LOW_VERSE = [
+ [50,43,47,50,43,45,50,45],
+ [50,43,50,43,43,48],
+ [48,43,47,43,48,45,50,50],
+ [50,43,48,40,50,43],
+]
+MIDDLE_CHORUS = [
+ MIDDLE_VERSE[2],
+ [60,59,55,55,59,60],
+ MIDDLE_VERSE[2], MIDDLE_VERSE[3],
+]
+LOW_CHORUS = [
+ LOW_VERSE[2],
+ [48,43,47,43,47,48],
+ LOW_VERSE[2], LOW_VERSE[3],
+]
 for verse_number,lines in enumerate(VERSES,1):
     for is_chorus,texts,tune in [(False,lines,VERSE),(True,REFRAIN,CHORUS)]:
         start=len(sections)*32
         sections.append(dict(label=('Chorus '+str(verse_number)) if is_chorus else ('Verse '+str(verse_number)),start=start*PPQ,end=(start+32)*PPQ,lyrics=[' '.join(t.replace('|','').split()).replace(' ~','') for t in texts]))
-        for i,(notes,text) in enumerate(zip(tune,texts)):phrase(start+i*8,notes,text)
-        for bar,(first,second) in enumerate(HARMONY):
-            add(parts[1],start+1+bar*4,first,2,'ah')
-            add(parts[1],start+3+bar*4,second,1 if bar==7 else 2,'ooh')
-        # The responding voice waits through the opening phrase, then answers at cadences.
-        for offset,pitches,words in [
-            (13,[67,64,67],['auld','lang','syne']),
-            (29,[62,64,67],['auld','lang','syne']),
-        ]:
-            for j,(pitch,word) in enumerate(zip(pitches,words)):
-                add(parts[2],start+offset+j,pitch,1,word,pronunciation=PRONUNCIATION.get(word,word))
+        middle=MIDDLE_CHORUS if is_chorus else MIDDLE_VERSE
+        low=LOW_CHORUS if is_chorus else LOW_VERSE
+        for i,(notes,text) in enumerate(zip(tune,texts)):
+            phrase(start=start+i*8,part=parts[0],notes=notes,text=text)
+            phrase(start=start+i*8,part=parts[1],notes=[(pitch,note[1]) for pitch,note in zip(middle[i],notes)],text=text)
+            phrase(start=start+i*8,part=parts[2],notes=[(pitch,note[1]) for pitch,note in zip(low[i],notes)],text=text)
 
 score=dict(version=1,id='auld-lang-syne',title='Auld Lang Syne',normalizedTitle='auld lang syne',
     aliases=['old lang syne'],composer='Traditional · words by Robert Burns',language='sco',
@@ -95,7 +112,7 @@ score=dict(version=1,id='auld-lang-syne',title='Auld Lang Syne',normalizedTitle=
     sources=[
       dict(title='Burns text, 1887 edition',url='https://en.wikisource.org/wiki/The_Poetical_Works_of_Robert_Burns/Auld_Lang_Syne'),
       dict(title='Traditional melody and common lyric variants',url='https://en.wikipedia.org/wiki/Auld_Lang_Syne')],
-    rights='Traditional melody and Burns text are public domain. Original studio harmony and response arrangement supplied under MIT. Scots words use pronunciation hints for the English voice engine.')
+    rights='Traditional melody and Burns text are public domain. Original three-part choir arrangement supplied under MIT. Scots words use pronunciation hints for the English voice engine.')
 dest=ROOT/'public/choir/auld-lang-syne';dest.mkdir(parents=True,exist_ok=True)
 (dest/'score.json').write_text(json.dumps(score,indent=2))
 catalog=[{**score,'parts':[{k:v for k,v in p.items() if k!='events'} for p in parts]}]

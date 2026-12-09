@@ -34,7 +34,7 @@ try{
   let source=await response.text();
   const marker='i=t.message(n,s(e));';
   assert(source.includes(marker),'Update test probe when the upstream head bundle changes');
-  source=source.replace(marker,marker+'window.headFrames??={};window.headFrames[JSON.stringify(t.body)]={time:e,frame:n,rate:t.sampleRate,hop:t.hop,rms:i.t.outRms};');
+  source=source.replace(marker,marker+`window.headFrames??={};window.headFrameIds??=new WeakMap();if(!window.headFrameIds.has(t))window.headFrameIds.set(t,String(window.headFrameId=(window.headFrameId||0)+1));window.headFrames[window.headFrameIds.get(t)]={time:e,frame:n,rate:t.sampleRate,hop:t.hop,rms:i.t.outRms,f0:i.t.f0};`);
   await route.fulfill({response,body:source});
  });
  await page.goto('http://127.0.0.1:'+server.address().port);
@@ -45,7 +45,7 @@ try{
  assert.equal(await page.locator('.cr-singer canvas').count(),3);
  assert.equal(await page.evaluate(()=>localStorage.getItem('chorus-room:scores:v1')),null);
  const defaults=await page.locator('.cr-role select').evaluateAll(selects=>selects.map(s=>s.value));
- assert.deepEqual(defaults,['lead','harmony','response']);
+ assert.deepEqual(defaults,['alto','middle','low']);
  // Audit the actual audible solo mixes against independently decoded source stems.
  for(const name of ['Nova','Milo','Pip']){
   await page.getByRole('button',{name:'Solo '+name,exact:true}).click();
@@ -58,7 +58,7 @@ try{
  }
  const correlations=await page.evaluate(async()=>{
   const context=new AudioContext();
-  const ids=['lead','harmony','response'];
+  const ids=['alto','middle','low'];
   const references=await Promise.all(ids.map(async id=>context.decodeAudioData(await (await fetch('/choir/auld-lang-syne/'+id+'.mp3')).arrayBuffer())));
   const correlation=(a,b)=>{
    let dot=0,aa=0,bb=0;
@@ -73,17 +73,18 @@ try{
   for(let j=0;j<3;j++)if(i!==j)assert(Math.abs(correlations[i][j])<.98);
  }
  // Change each assignment and check the one-to-one mapping remains intact.
- await page.getByLabel('Nova part',{exact:true}).selectOption('response');
- await page.getByLabel('Milo part',{exact:true}).selectOption('lead');
- await page.getByLabel('Pip part',{exact:true}).selectOption('harmony');
- assert.deepEqual(await page.locator('.cr-role select').evaluateAll(selects=>selects.map(s=>s.value)),['response','lead','harmony']);
- for(const [name,id] of [['Nova','lead'],['Milo','harmony'],['Pip','response']])await page.getByLabel(name+' part',{exact:true}).selectOption(id);
+ await page.getByLabel('Nova part',{exact:true}).selectOption('low');
+ await page.getByLabel('Milo part',{exact:true}).selectOption('alto');
+ await page.getByLabel('Pip part',{exact:true}).selectOption('middle');
+ assert.deepEqual(await page.locator('.cr-role select').evaluateAll(selects=>selects.map(s=>s.value)),['low','alto','middle']);
+ for(const [name,id] of [['Nova','alto'],['Milo','middle'],['Pip','low']])await page.getByLabel(name+' part',{exact:true}).selectOption(id);
  await page.waitForTimeout(100);
  await page.getByRole('button',{name:'▶ Play',exact:true}).click();
  await page.waitForFunction(()=>parseFloat(document.querySelector('input[type=range]').value)>2);
+ await page.waitForFunction(()=>Object.keys(window.headFrames||{}).length===3&&Object.values(window.headFrames).every(frame=>frame.rms>.01));
  const opening=await page.evaluate(()=>window.headFrames);
  assert.equal(Object.keys(opening).length,3);
- assert(opening['{"female":0,"child":1}'].rms<.0001);
+ assert(Object.values(opening).every(frame=>frame.rms>.01));
  // A complete uninterrupted performance reaches the final chorus and stops.
  await page.waitForFunction(()=>document.querySelector('.cr-transport button').textContent==='▶ Play'&&Number(document.querySelector('input[type=range]').value)>218,null,{timeout:240000});
  await page.getByRole('combobox',{name:'Song section'}).selectOption('Verse 5');

@@ -20,7 +20,7 @@ try{
    notes.push([event.pitch,event.duration/score.ppq]);tick=event.start+event.duration;
   }
   if(tick<score.endTick)notes.push([0,(score.endTick-tick)/score.ppq]);
-  writeFileSync('.render-input/'+part.id+'.json',JSON.stringify({bpm:score.tempoMap[0].bpm,t0:.3,notes,syllables}));
+  writeFileSync('.render-input/'+part.id+'.json',JSON.stringify({bpm:score.tempoMap[0].bpm,t0:.3,vibrato:part.vibrato??35,notes,syllables}));
   console.log(part.id,notes.length,'events',syllables.length,'syllables');
  }
 }finally{await server.close()}
